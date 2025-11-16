@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h1>Contact us</h1>
+        <input id="name" type="text" placeholder="Enter your name"/>
+        <input id="mail" type="number" placeholder="Enter your contact number"/>
+        <input id="pass" type="text" placeholder="Enter description"/>
+    
+        <button onclick="alert()">Submit form</button>
+        <h5 id="output"></h5>
+    </div>
+</body>
+<script>
+    function alert(){
+        var a=document.getElementById("name").value;
+        var b=document.getElementById("mail").value;
+        var c=document.getElementById("pass").value;
+        var e=document.getElementById("output");
+        if (a!=""&&b!=""&&c!=""){
+            e.innerHTML="Form submitted successfully";
+            e.style.color="green";
+        }else{
+            e.innerHTML="Please fill up all spaces";
+            e.style.color="red";
+        }
+    }
+</script>
+<style>
+    div{
+        display: flex;
+        flex-direction: column;
+        width: 500px;
+        height: 500px;
+        justify-content:center;
+        align-items: center;
+        box-shadow: 0 4px 12px rgba(0,0,0,1);
+        border-radius: 10px;
+        gap: 30px;
+        
+    }
+    input{
+        width: 300px;
+        height: 50px;
+    }
+    button{
+        height: 40px;
+        width: 120px;
+        border-radius: 10px;
+        color: white;
+    }
+    button:hover{
+        background-color: black;
+       
+    }
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: linear-gradient(-45deg,red,blue,lightgreen,yellow,white,black);
+        animation: hi 5s ease-in-out infinite;
+        background-size: 200% 200%;
+    }
+    @keyframes hi {
+        0%{
+            background-position: 0% 50%;
+        }
+        50%{
+             background-position: 50% 100%;
+        }
+        100%{
+            background-position: 0% 50%;
+        }
+    }
+    h1{
+        font-size: 30px;
+        color: red;
+    }
+</style>
+</html>
